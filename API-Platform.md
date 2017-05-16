@@ -82,7 +82,12 @@ API에 대한 쉬운 관리, 모니터링 및 유료화 그리고, API에 대한
 ### Portal
 * API 사용자가 로그인을 한 후, API에 대한 사용법이나 샘플 또는 테스트 등을 할 수 있는 기능등을 제공
 * API를 만드는 것도 중요하지만 편이성을 제공해서 API사용자가 잘 사용할 수 있데 하는 것이 중요
-* [Swagger(오픈소스)](https://github.com/wordnik/swagger-core) : API 메뉴얼 또는 테스트 사이트를 제공
+* [Swagger(오픈소스)](https://github.com/wordnik/swagger-core) : API에 대한 메뉴얼 자동 생성 및 테스트 사이트 생성 기능을 제공
+
+## API Governance
+* 여러 부서가 일을하는 경우, API 의 메세지 포맷이나 API URL의 Naming convention이 다른 일이 발생
+* REST/JSON의 경우 WSDL과 같은 메세지 포맷에 대한 표준 자체가 없기 때문에 자유도가 증가하여 표준화가 매우 어렵다.
+* API플랫폼을 사용하면 API 표준 준수를 강요할 수 있는 강제성을 통한 통제성을 확보함으로써 API를 중앙에서 집중 관리할 수 있는 장점
 
 
 출처 : http://bcho.tistory.com/808
