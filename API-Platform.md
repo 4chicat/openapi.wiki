@@ -70,7 +70,7 @@ API에 대한 쉬운 관리, 모니터링 및 유료화 그리고, API에 대한
 * 평균 응답 시간
 * 서비스의 정상적인 상태 체크
 * 예시
-![API Traffic 모니터링](http://cfile3.uf.tistory.com/image/265AA543526FDBF6271BA1)
+<br/>![API Traffic 모니터링](http://cfile3.uf.tistory.com/image/265AA543526FDBF6271BA1)
 
 ### Monetization(유료화 모델)
 * API의 과금 정책 월단위, 사용자 단위, 호출 단말건,호출 건수별 등 다양한 정책을 적용할 수 있다.
