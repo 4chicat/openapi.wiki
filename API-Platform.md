@@ -33,3 +33,10 @@ API에 대한 쉬운 관리, 모니터링 및 유료화 그리고, API에 대한
 ## 주요 기능
 ![API 플랫폼 주요 기능](http://cfile2.uf.tistory.com/image/21178642526FDBDF246466)
 
+### API 인증
+* API Key를 발급
+* 주로 OAuth 기반
+
+### SLA(Service Level Agreement) management
+* 서비스에 대해서 약속한 수준의 비기능 요건을 만족해주는 것
+* 예) API 사용자별로 하루에 1000건의 call을 제공
